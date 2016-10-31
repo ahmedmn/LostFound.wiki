@@ -1,3 +1,1 @@
-[[https://github.com/ahmedmn/LostFound/blob/master/docs/classDiagram.png|alt=octocat]]
-
-[[https://github.com/ahmedmn/LostFound/blob/master/docs/daoEntities.png|alt=octocat]]
+[[https://github.com/ahmedmn/LostFound/blob/master/docs/Lost&Found_class_diagram.png|alt=octocat]]
